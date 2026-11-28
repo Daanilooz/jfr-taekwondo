@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JFR Taekwondo - Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" type="image/svg+xml" href="imagenes/logo.svg">
+</head>
+<body>
+
+    <!-- Cabecera -->
+    <header>
+        <img src="imagenes/logo.svg" alt="Logo JFR" class="logo">
+        <h1>JFR TAEKWONDO</h1>
+        <p>Club de Taekwondo en A Coruña</p>
+    </header>
+
+    <!-- Menú para cambiar de pag -->
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="club.html">El club</a>
+        <a href="taekwondo.html">Taekwondo</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <main>
+
+        <h2>Contacto</h2>
+
+        <p>
+            Si quieres saber más sobre JFR Taekwondo,
+            puedes consultar la ubicación del club
+            o rellenar el siguiente formulario.
+        </p>
+
+        <!-- Formulario -->
+        <h2>Formulario de contacto</h2>
+
+        <form action="mailto:naturalsportcoruna@gmail.com"
+              method="post" enctype="text/plain">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre"
+                   name="nombre" required>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="email" id="correo"
+                   name="correo" required>
+
+            <label for="motivo">Motivo de consulta:</label>
+            <select id="motivo" name="motivo">
+                <option value="informacion">Información</option>
+                <option value="clases">Clases</option>
+                <option value="otros">Otros</option>
+            </select>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje"
+                      rows="5" required></textarea>
+
+            <br>
+
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar">
+
+        </form>
+
+        <!-- Datos de contacto -->
+        <h2>¿Dónde estamos?</h2>
+
+        <p>
+            JFR Taekwondo se encuentra en
+            A Coruña, en el Polígono de A Grela.
+        </p>
+
+        <p>
+            <strong>Dirección:</strong>
+            Rúa Galileo Galilei, 36, A Coruña.
+        </p>
+
+        <p>
+            <strong>Teléfono:</strong>
+            <a href="tel:685140328">685 140 328</a>
+        </p>
+
+        <p>
+            <strong>Correo:</strong>
+            <a href="mailto:naturalsportcoruna@gmail.com">
+                naturalsportcoruna@gmail.com
+            </a>
+        </p>
+
+        <!-- Mapa del club -->
+        <h2>Mapa</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=Rua+Galileo+Galilei+36+A+Coruna&amp;output=embed"
+            title="Ubicación JFR Taekwondo">
+        </iframe>
+
+        <!-- Info adicional -->
+        <aside>
+            <h3>Información</h3>
+            <p>
+                Para consultar horarios y disponibilidad
+                de clases, es mejor contactar directamente
+                con el club.
+            </p>
+        </aside>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>JFR Taekwondo - Proyecto de Lenguajes de Marcas</p>
+    </footer>
+
+</body>
+</html>
